@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+.cache/
+__pycache__/
+*.pyc
+*.blend1
+*.log
+dist/
+.vercel/
+.env*
+trailer/*.mp4

@@ -1,0 +1,23 @@
+{
+  "name": "bellworn",
+  "version": "1.0.0",
+  "description": "An original top-down action roguelike set in a drowned cathedral",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build": "node tools/pack.mjs",
+    "lint": "eslint src tools tests trailer",
+    "check": "npm run lint && npm test && npm run build",
+    "format": "prettier --write src tests tools/*.mjs trailer/*.mjs eslint.config.mjs index.html style.css",
+    "format:check": "prettier --check src tests tools/*.mjs trailer/*.mjs eslint.config.mjs index.html style.css"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@napi-rs/canvas": "0.1.100",
+    "esbuild": "0.28.2",
+    "eslint": "10.17.0",
+    "prettier": "3.6.2"
+  }
+}

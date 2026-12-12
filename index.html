@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"
+    />
+    <meta name="theme-color" content="#050b0e" />
+    <meta
+      name="description"
+      content="Bellworn, a dark fantasy action roguelike. Cast spells and turn the Drowned Choir's volleys against it."
+    />
+    <title>Bellworn</title>
+    <link rel="icon" href="assets/seal.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="stage" aria-label="Bellworn">
+      <canvas id="field" width="1920" height="1080" aria-label="Battlefield"></canvas>
+      <section id="ui" aria-label="Game menus">
+        <div class="boot">
+          <div class="seal"></div>
+          <h1>Bellworn</h1>
+          <div class="meter"><i id="progress"></i></div>
+          <span id="loading">Waking the bells</span>
+        </div>
+      </section>
+      <span id="status" class="hidden" role="status"></span>
+    </main>
+    <noscript>Enable JavaScript to play Bellworn.</noscript>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

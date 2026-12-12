@@ -1,0 +1,9 @@
+art/
+trailer/
+tests/
+dist/
+node_modules/
+.ruff_cache/
+**/__pycache__/
+docs/*.jpg
+.env*
