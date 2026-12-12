@@ -6,7 +6,7 @@
 
 An original single-player, top-down action roguelike. Climb from the flooded Tide Court to Eclipse Spire. When the Choir fills the screen with fire, ring your bell and send the whole volley back.
 
-[Watch the 70-second gameplay trailer](https://raw.githubusercontent.com/jz0204/Roguelike-game/main/docs/Bellworn-Trailer.mp4)
+**[Play Bellworn](https://jz0204.github.io/Roguelike-game/)** · [Watch the 70-second gameplay trailer](https://raw.githubusercontent.com/jz0204/Roguelike-game/main/docs/Bellworn-Trailer.mp4)
 
 ## Play
 
@@ -82,3 +82,7 @@ Import this repository on Vercel with the project root set to the repository roo
 | `art/`, `trailer/` | Source rigs, procedural score, effects, 3D film sets, replay capture, and final edit |
 
 For the optional media toolchain and browser tests, see [Production notes](PRODUCTION.md). Asset provenance and open licenses are listed in [Credits](CREDITS.md).
+
+## License
+
+The original game code is available under the [MIT License](LICENSE). Third-party assets and fonts retain the licenses listed in [Credits](CREDITS.md).
